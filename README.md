@@ -76,11 +76,26 @@ To make the installer you need [NSIS](https://nsis.sourceforge.io/).
 
 `make-appfiles.py` lists exactly which files the installer adds, so the uninstaller only ever removes those.
 
-### What's in here
+### All the files
 
-- `app/` is the cat itself. `main.js` runs the window, menus and settings, `index.html` is the cat and its sign, `watcher.js` checks the active window, and `calendar.js` reads iCal links.
-- `installer/` is the Windows installer script and icon.
-- `assets/sounds/` holds the cat sounds. They're also built into `index.html`, so the app needs no extra files.
+Everything is on the [latest release](https://github.com/MarcoJHB/calendar-cat/releases/latest) page. Download **Calendar-Cat-Setup.exe** to install the cat, or **Source code (zip)** for all the files below.
+
+| File | What it is |
+|---|---|
+| `app/main.js` | Runs the cat's window, menus, tray icon, settings and snapping |
+| `app/index.html` | The cat, its sign, the forms and the tutorial (the sounds are built in) |
+| `app/watcher.js` | Checks which window is in front, full screen, and the distracting-sites list |
+| `app/calendar.js` | Reads Google Calendar iCal links |
+| `app/preload.js` | Connects the sign to the main app |
+| `app/package.json`, `app/package-lock.json` | The app's details and the one library it uses |
+| `app/tray-16.png`, `tray-24.png`, `tray-32.png` | The tray icon at three sizes |
+| `installer/installer.nsi` | The Windows installer script |
+| `installer/make-appfiles.py` | Lists the installed files so uninstalling only removes those |
+| `installer/README.txt` | The help file that comes with the installed cat |
+| `installer/cat.ico` | The cat icon for the Start menu and installer |
+| `assets/sounds/*.mp3` | The four cat sounds (time's up, Analytics, Reddit, done) |
+| `docs/` | The pictures on this page |
+| `SOUND-CREDITS.txt` | Who recorded the sounds, and their licences |
 
 ## Credits
 
