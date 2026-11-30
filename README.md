@@ -71,7 +71,7 @@ npx electron .
 To make the installer you need [NSIS](https://nsis.sourceforge.io/).
 
 1. Package the app for Windows (for example with `@electron/packager`) and copy the packaged folder into `installer/app`.
-2. Copy `installer/cat.ico`, `README.txt` and `SOUND-CREDITS.txt` into `installer/app` too.
+2. Copy `installer/cat.ico`, `installer/README.txt` and `SOUND-CREDITS.txt` into `installer/app` too.
 3. In `installer`, run `python make-appfiles.py`, then `makensis installer.nsi`.
 
 `make-appfiles.py` lists exactly which files the installer adds, so the uninstaller only ever removes those.
