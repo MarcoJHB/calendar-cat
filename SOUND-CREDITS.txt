@@ -1,0 +1,15 @@
+CALENDAR CAT - SOUND CREDITS
+============================
+All cat sounds are real recordings, trimmed, filtered and volume-levelled for the cat.
+
+timesup.mp3, analytics.mp3, done.mp3 and the meow in reddit.mp3
+  "Cat Purr & Meow" by Kerzoven (16 April 2022), CC0 1.0 (public domain).
+  https://opengameart.org/content/cat-purr-meow
+  timesup = cat_softmew.wav, analytics = cat_mewfood.wav (second meow, twice,
+  the second slightly higher), done = cat_mewpurr.wav.
+
+The hiss in reddit.mp3
+  "Cat Hiss" by cdonahueucsd, CC BY 4.0 (credit required, keep this notice).
+  https://freesound.org/people/cdonahueucsd/sounds/620962/
+  https://creativecommons.org/licenses/by/4.0/
+  Changes: first 0.5 s used, fade-out, volume levelled, joined to a meow.

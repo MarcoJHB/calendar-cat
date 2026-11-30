@@ -1,0 +1,25 @@
+const { contextBridge, ipcRenderer } = require('electron');
+
+contextBridge.exposeInMainWorld('catApi', {
+  getCalendar: () => ipcRenderer.invoke('get-calendar'),
+  getUrls: () => ipcRenderer.invoke('get-urls'),
+  saveUrls: (text) => ipcRenderer.invoke('save-urls', text),
+  setInteractive: (on) => ipcRenderer.send('set-interactive', on),
+  moveBy: (dx, dy) => ipcRenderer.send('move-by', dx, dy),
+  moveDone: () => ipcRenderer.send('move-done'),
+  showMenu: () => ipcRenderer.send('show-menu'),
+  openCalendar: () => ipcRenderer.send('open-calendar'),
+  onCalendar: (fn) => ipcRenderer.on('calendar', (_e, data) => fn(data)),
+  onEditSettings: (fn) => ipcRenderer.on('edit-settings', () => fn()),
+  onNewTask: (fn) => ipcRenderer.on('new-task', () => fn()),
+  onShowTutorial: (fn) => ipcRenderer.on('show-tutorial', () => fn()),
+  tutorialDone: () => ipcRenderer.invoke('tutorial-done'),
+  onEditSites: (fn) => ipcRenderer.on('edit-sites', () => fn()),
+  onSnapped: (fn) => ipcRenderer.on('snapped', () => fn()),
+  getSites: () => ipcRenderer.invoke('get-sites'),
+  saveSites: (text) => ipcRenderer.invoke('save-sites', text),
+  setMode: (m) => ipcRenderer.invoke('set-mode', m),
+  startTask: (title, minutes) => ipcRenderer.invoke('start-task', title, minutes),
+  extendTask: (minutes) => ipcRenderer.invoke('extend-task', minutes),
+  endTask: () => ipcRenderer.invoke('end-task'),
+});
